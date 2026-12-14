@@ -59,7 +59,10 @@
 
 
 @navbarBackgroundImage: none;
-@navbarBackgroundColor: #134e4a;
+@navbarBackgroundColor: #ffffff;
+@navbarBorderColor: #e4e9e7;
+@navbarTextColor: #3e4c59;
+@navbarActiveTextColor: #134e4a;
 @versionActiveColor: #e6f0ee;
 
 @mutedAccordionHeaderColor: #f2f5f4;

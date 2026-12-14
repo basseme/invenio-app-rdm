@@ -1,0 +1,104 @@
+// SPDX-License-Identifier: MIT
+//
+// "Soft" site header: a light bar with pill-shaped navigation links.
+// Only the main header is changed; community-themed headers
+// (.theme-default) keep their own colors.
+
+.outer-navbar:not(.theme-default) {
+  background-image: none;
+  background-color: @navbarBackgroundColor;
+  border-bottom: 1px solid @navbarBorderColor;
+
+  a {
+    color: @navbarTextColor;
+  }
+
+  #invenio-nav.ui.inverted.menu {
+    background: transparent;
+
+    .item,
+    .item:hover,
+    .ui.menu .item:hover {
+      background: transparent;
+      color: @navbarTextColor;
+    }
+
+    a.logo {
+      color: @textColor;
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    // Icons in the header were made for a dark bar
+    .inverted.icon {
+      color: @navbarTextColor;
+    }
+
+    .ui.menu .item a:not(.ui.button) {
+      padding: 0.65rem 1rem;
+      margin: 0 0.1rem;
+      border-radius: @pillRadius;
+      font-weight: 600;
+      color: @navbarTextColor;
+
+      &:hover,
+      &:focus-visible {
+        background-color: @softAccentSurfaceColor;
+        color: @navbarActiveTextColor;
+      }
+    }
+
+    .ui.menu .item.active a:not(.ui.button) {
+      background-color: @softAccentSurfaceColor;
+      color: @navbarActiveTextColor;
+    }
+
+    .ui.button.auth-button {
+      background-color: @secondaryColor;
+      color: @white;
+
+      &:hover,
+      &:focus-visible {
+        background-color: lighten(@secondaryColor, 12%);
+      }
+    }
+
+    .ui.button.signup {
+      background-color: @primaryColor;
+      color: @white;
+
+      &:hover,
+      &:focus-visible {
+        background-color: @primaryDarkenColor;
+      }
+    }
+
+    #user-profile-dropdown-btn.ui.button.text {
+      background-color: @softSurfaceColor;
+      color: @textColor;
+    }
+  }
+
+  // Search field in the header
+  #header-search-bar .ui.action.input {
+    > input {
+      background-color: @softSurfaceColor;
+      border-color: transparent;
+      border-radius: @pillRadius 0 0 @pillRadius !important;
+      color: @textColor;
+
+      &::placeholder {
+        color: @mutedTextColor;
+      }
+
+      &:focus {
+        border-color: @focusedFormBorderColor;
+        background-color: @white;
+      }
+    }
+
+    > .button:last-child {
+      border-radius: 0 @pillRadius @pillRadius 0 !important;
+    }
+  }
+}

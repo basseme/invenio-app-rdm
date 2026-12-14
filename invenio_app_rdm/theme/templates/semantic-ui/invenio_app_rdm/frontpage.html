@@ -21,6 +21,26 @@
     {% endif %}
   {%- endblock intro_section %}
 
+  {%- block frontpage_actions %}
+    <section class="ui container frontpage-actions" aria-label="{{ _('Get started') }}">
+      <a class="frontpage-action find" href="{{ url_for('invenio_search_ui.search') }}">
+        <span class="frontpage-action-title">{{ _("Find research") }}</span>
+        <span class="frontpage-action-text">{{ _("Browse datasets, publications and software, and narrow them down with filters.") }}</span>
+        <span class="frontpage-action-link">{{ _("Explore records") }} <i class="arrow right icon" aria-hidden="true"></i></span>
+      </a>
+      <a class="frontpage-action share" href="{{ url_for('invenio_app_rdm_records.deposit_create') }}">
+        <span class="frontpage-action-title">{{ _("Share your work") }}</span>
+        <span class="frontpage-action-text">{{ _("Upload files, describe them once and get a DOI you can cite.") }}</span>
+        <span class="frontpage-action-link">{{ _("Start an upload") }} <i class="arrow right icon" aria-hidden="true"></i></span>
+      </a>
+      <a class="frontpage-action join" href="{{ url_for('invenio_communities.communities_frontpage') }}">
+        <span class="frontpage-action-title">{{ _("Join a community") }}</span>
+        <span class="frontpage-action-text">{{ _("Collect work from your lab, faculty or project in one place.") }}</span>
+        <span class="frontpage-action-link">{{ _("See communities") }} <i class="arrow right icon" aria-hidden="true"></i></span>
+      </a>
+    </section>
+  {%- endblock frontpage_actions %}
+
   {%- block top_banner %}
     {{ communities_carousel() }}
   {%- endblock top_banner %}

@@ -31,7 +31,7 @@
                   {%- if config.THEME_LOGO %}
                       <a class="logo-link" href="{{ invenio_url_for('invenio_app_rdm.index') }}">
                       <img class="ui image rdm-logo"
-                            src="{{ url_for('static', filename=config.THEME_LOGO) }}"
+                            src="{{ url_for('static', filename=config.get('THEME_LOGO_ON_LIGHT') or config.THEME_LOGO) }}"
                             alt="{{ _(config.THEME_SITENAME) }} {{ _('home') }}"/>
                     </a>
                   {%- else %}

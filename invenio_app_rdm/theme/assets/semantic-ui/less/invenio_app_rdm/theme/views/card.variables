@@ -1,2 +1,7 @@
 @largeDesktopScreenCardHeight: 21.76rem;
 @normalDesktopScreenCardHeight: 16.53rem;
+
+/* Soft look: rounded cards with a hairline border */
+@borderRadius: @softCardRadius;
+@boxShadow: 0 0 0 1px #e4e9e7;
+@hoverShadow: @softShadow, 0 0 0 1px #d5ddda;

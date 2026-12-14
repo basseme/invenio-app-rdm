@@ -326,7 +326,7 @@ Set it to `None` to disable the tag.
 THEME_LOGO = "images/invenio-rdm.svg"
 """Theme logo."""
 
-THEME_LOGO_ON_LIGHT = "images/invenio-rdm-dark.svg"
+THEME_LOGO_ON_LIGHT = "images/qmic-logo.png"
 """Logo shown on the light site header.
 
 The main header has a light background, so it needs a dark logo. If you set

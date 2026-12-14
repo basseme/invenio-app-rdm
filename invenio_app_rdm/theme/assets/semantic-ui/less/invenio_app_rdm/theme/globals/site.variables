@@ -6,10 +6,10 @@
     Brand Colors
 --------------------*/
 
-@primaryColor: #b91c1c;
+@primaryColor: #d42021;
 @secondaryColor: #1f2933;
-@featuredListBackgroundColor: #b91c1c;
-@primaryDarkenColor: #991b1b;
+@featuredListBackgroundColor: #d42021;
+@primaryDarkenColor: #b31b1c;
 
 // backwards compatibility
 @brandColor: @primaryColor;
@@ -48,8 +48,8 @@
 @footerTextDarkColor: #ffffff;
 
 @errorTextColor: #9f3a38;
-@focusedFormBorderColor: #b91c1c;
-@focusedFormMutedBorderColor: #b91c1c;
+@focusedFormBorderColor: #d42021;
+@focusedFormMutedBorderColor: #d42021;
 
 @highlightHeaderColor: #f4f4f5;
 @highlightBackgroundColor: @highlightHeaderColor;
@@ -73,7 +73,7 @@
       Links
 --------------------*/
 
-@linkColor: #991b1b;
+@linkColor: #b31b1c;
 @linkUnderline: none;
 @linkHoverColor: darken(saturate(@linkColor, 20), 15, relative);
 @linkHoverUnderline: underline;

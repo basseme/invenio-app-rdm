@@ -6,6 +6,6 @@
 
 /* Soft look: pill-shaped buttons on a quiet neutral */
 @borderRadius: @pillRadius;
-@backgroundColor: #e4e9e7;
+@backgroundColor: #e7e5e4;
 @horizontalPadding: 1.6em;
 @textOnlyHorizontalPadding: 0.5rem;

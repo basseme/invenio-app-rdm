@@ -6,10 +6,10 @@
     Brand Colors
 --------------------*/
 
-@primaryColor: #0f766e;
+@primaryColor: #b91c1c;
 @secondaryColor: #1f2933;
-@featuredListBackgroundColor: #0f766e;
-@primaryDarkenColor: #115e59;
+@featuredListBackgroundColor: #b91c1c;
+@primaryDarkenColor: #991b1b;
 
 // backwards compatibility
 @brandColor: @primaryColor;
@@ -23,11 +23,11 @@
 @darkGray: #333;
 @textColor: #1f2933;
 @mutedTextColor: #52606d;
-@pageBackground: #f7faf9;
-@softSurfaceColor: #f2f5f4;
-@softAccentSurfaceColor: #e6f0ee;
+@pageBackground: #fafafa;
+@softSurfaceColor: #f4f4f5;
+@softAccentSurfaceColor: #fdecec;
 @borderColor: rgba(31, 41, 51, 0.12);
-@solidBorderColor: #d5ddda;
+@solidBorderColor: #d6d3d1;
 @green: #048622;
 @signupColor: @green;
 
@@ -41,31 +41,31 @@
 @embargoed-components-background-color: #fbf8ee;
 @embargoed-components-border-color: #c9ba9b;
 
-@footerLightColor: #134e4a;
-@footerDarkColor: #0f3d3a;
+@footerLightColor: #7f1d1d;
+@footerDarkColor: #5c1414;
 @subFooterColor: @footerDarkColor;
 @footerTextLightColor: #ffffff;
 @footerTextDarkColor: #ffffff;
 
 @errorTextColor: #9f3a38;
-@focusedFormBorderColor: #0f766e;
-@focusedFormMutedBorderColor: #0f766e;
+@focusedFormBorderColor: #b91c1c;
+@focusedFormMutedBorderColor: #b91c1c;
 
-@highlightHeaderColor: #eef3f1;
+@highlightHeaderColor: #f4f4f5;
 @highlightBackgroundColor: @highlightHeaderColor;
 @highlightBackgroundColorHover:  darken(saturate(@highlightHeaderColor, 20), 15, relative);
-@highlightLandingPageBackgroundColor: #e6f0ee;
-@selectedColor: #e6f0ee;
+@highlightLandingPageBackgroundColor: #fdecec;
+@selectedColor: #fdecec;
 
 
 @navbarBackgroundImage: none;
 @navbarBackgroundColor: #ffffff;
-@navbarBorderColor: #e4e9e7;
+@navbarBorderColor: #e7e5e4;
 @navbarTextColor: #3e4c59;
-@navbarActiveTextColor: #134e4a;
-@versionActiveColor: #e6f0ee;
+@navbarActiveTextColor: #7f1d1d;
+@versionActiveColor: #fdecec;
 
-@mutedAccordionHeaderColor: #f2f5f4;
+@mutedAccordionHeaderColor: #f4f4f5;
 @defaultBrandColor: #434C5E;
 
 
@@ -73,7 +73,7 @@
       Links
 --------------------*/
 
-@linkColor: #115e59;
+@linkColor: #991b1b;
 @linkUnderline: none;
 @linkHoverColor: darken(saturate(@linkColor, 20), 15, relative);
 @linkHoverUnderline: underline;

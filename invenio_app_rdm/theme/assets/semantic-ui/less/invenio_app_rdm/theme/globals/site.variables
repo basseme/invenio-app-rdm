@@ -6,10 +6,10 @@
     Brand Colors
 --------------------*/
 
-@primaryColor: #0377cd;
-@secondaryColor: #fb8273;
-@featuredListBackgroundColor: #4899DB;
-@primaryDarkenColor: #0267b2;
+@primaryColor: #d42021;
+@secondaryColor: #1f2933;
+@featuredListBackgroundColor: #d42021;
+@primaryDarkenColor: #b31b1c;
 
 // backwards compatibility
 @brandColor: @primaryColor;
@@ -21,6 +21,13 @@
 --------------------*/
 
 @darkGray: #333;
+@textColor: #1f2933;
+@mutedTextColor: #52606d;
+@pageBackground: #fafafa;
+@softSurfaceColor: #f4f4f5;
+@softAccentSurfaceColor: #fdecec;
+@borderColor: rgba(31, 41, 51, 0.12);
+@solidBorderColor: #d6d3d1;
 @green: #048622;
 @signupColor: @green;
 
@@ -34,33 +41,31 @@
 @embargoed-components-background-color: #fbf8ee;
 @embargoed-components-border-color: #c9ba9b;
 
-@footerLightColor: #0377cd;
-@footerDarkColor: #0047a8;
+@footerLightColor: #7f1d1d;
+@footerDarkColor: #5c1414;
 @subFooterColor: @footerDarkColor;
 @footerTextLightColor: #ffffff;
 @footerTextDarkColor: #ffffff;
 
 @errorTextColor: #9f3a38;
-@focusedFormBorderColor: #2185d0;
-@focusedFormMutedBorderColor: #2185d0;
+@focusedFormBorderColor: #d42021;
+@focusedFormMutedBorderColor: #d42021;
 
-@highlightHeaderColor: #ededed;
+@highlightHeaderColor: #f4f4f5;
 @highlightBackgroundColor: @highlightHeaderColor;
 @highlightBackgroundColorHover:  darken(saturate(@highlightHeaderColor, 20), 15, relative);
-@highlightLandingPageBackgroundColor: rgba(173, 206, 224, 0.52);
-@selectedColor: #ededed;
+@highlightLandingPageBackgroundColor: #fdecec;
+@selectedColor: #fdecec;
 
 
-@navbarBackgroundImage: linear-gradient(
-  12deg,
-  rgba(3, 119, 205, 1),
-  rgba(3, 119, 205, 1) 15%,
-  rgba(251, 130, 115, 0.69)
-);
-@navbarBackgroundColor: rgba(3, 119, 205, 1);
-@versionActiveColor: #d9edf7;
+@navbarBackgroundImage: none;
+@navbarBackgroundColor: #ffffff;
+@navbarBorderColor: #e7e5e4;
+@navbarTextColor: #3e4c59;
+@navbarActiveTextColor: #7f1d1d;
+@versionActiveColor: #fdecec;
 
-@mutedAccordionHeaderColor: #f5f5f5;
+@mutedAccordionHeaderColor: #f4f4f5;
 @defaultBrandColor: #434C5E;
 
 
@@ -68,7 +73,7 @@
       Links
 --------------------*/
 
-@linkColor: #005b9e;
+@linkColor: #b31b1c;
 @linkUnderline: none;
 @linkHoverColor: darken(saturate(@linkColor, 20), 15, relative);
 @linkHoverUnderline: underline;
@@ -92,7 +97,20 @@
 @font-size-small: 12px;
 @font-size-tiny: 10px;
 @font-size-massive: 36px;
-@fontName: 'Helvetica';
+@fontName: 'Plus Jakarta Sans';
+@pageFont: @fontName, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+@headerFont: @pageFont;
+@importGoogleFonts: false;
+
+
+/*-------------------
+   Shape (rounded, soft look)
+--------------------*/
+
+@defaultBorderRadius: 0.75rem;
+@softCardRadius: 1.25rem;
+@pillRadius: 999px;
+@softShadow: 0 1px 2px rgba(31, 41, 51, 0.04), 0 4px 16px rgba(31, 41, 51, 0.06);
 
 
 /*-------------------

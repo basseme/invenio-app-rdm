@@ -1,0 +1,117 @@
+// SPDX-License-Identifier: MIT
+//
+// "Soft" front page: a calm hero with a large pill search field,
+// followed by three "get started" action cards.
+
+.outer-navbar:not(.theme-default) #frontpage-search-bar.frontpage-header {
+  height: auto;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 1.5rem 0 2rem;
+
+  @media all and (max-width: @largestMobileScreen) {
+    > .ui.container.grid {
+      width: auto !important;
+      margin-left: 1em !important;
+      margin-right: 1em !important;
+    }
+  }
+  background-color: @softSurfaceColor;
+
+  .frontpage-title.ui.header {
+    margin: 0 auto 0.75rem;
+    max-width: 46rem;
+    color: @textColor;
+    font-size: 2.6rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+
+    @media all and (max-width: @largestMobileScreen) {
+      font-size: 2rem;
+    }
+  }
+
+  .frontpage-subtitle {
+    margin: 0 auto 1.5rem;
+    max-width: 36rem;
+    color: @mutedTextColor;
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+
+  .ui.big.action.input {
+    padding: 0.35rem;
+    background-color: @white;
+    border-radius: @pillRadius;
+    box-shadow: @softShadow;
+
+    > input {
+      border: 0;
+      border-radius: @pillRadius 0 0 @pillRadius !important;
+      min-width: 0;
+      background: transparent;
+      color: @textColor;
+      font-size: 1.05rem;
+
+      &::placeholder {
+        color: @mutedTextColor;
+      }
+    }
+
+    > .ui.button {
+      border-radius: @pillRadius !important;
+      background-color: @primaryColor;
+      color: @white;
+      font-size: 1rem;
+
+      &:hover,
+      &:focus-visible {
+        background-color: @primaryDarkenColor;
+      }
+    }
+  }
+}
+
+.ui.container.frontpage-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+
+  .frontpage-action {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1.6rem;
+    border-radius: @softCardRadius;
+    color: @textColor;
+
+    &.find { background-color: #fde2e2; }
+    &.share { background-color: #f5ede4; }
+    &.join { background-color: #eceff3; }
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: none;
+      box-shadow: @softShadow;
+    }
+  }
+
+  .frontpage-action-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+  }
+
+  .frontpage-action-text {
+    color: #3e4c59;
+    line-height: 1.55;
+  }
+
+  .frontpage-action-link {
+    margin-top: 0.25rem;
+    color: @navbarActiveTextColor;
+    font-weight: 700;
+  }
+}

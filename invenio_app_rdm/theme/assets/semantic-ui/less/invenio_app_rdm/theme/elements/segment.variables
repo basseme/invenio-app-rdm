@@ -1,3 +1,8 @@
 /***********************************************
          Invenio App RDM Segment Variables
 ***********************************************/
+
+/* Soft look: rounded surfaces with a hairline border instead of a drop shadow */
+@borderRadius: @softCardRadius;
+@border: 1px solid #e7e5e4;
+@boxShadow: none;

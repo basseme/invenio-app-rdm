@@ -282,6 +282,11 @@ THEME_FRONTPAGE = False
 THEME_FRONTPAGE_TITLE = _("The turn-key research data management repository")
 """Frontpage title."""
 
+THEME_FRONTPAGE_SUBTITLE = _(
+    "Share your datasets, publications and software, and find work from others."
+)
+"""Short line shown under the front page title. Set it to ``None`` to hide it."""
+
 THEME_HEADER_TEMPLATE = "invenio_app_rdm/header.html"
 """Header base template."""
 
@@ -320,6 +325,14 @@ Set it to `None` to disable the tag.
 
 THEME_LOGO = "images/invenio-rdm.svg"
 """Theme logo."""
+
+THEME_LOGO_ON_LIGHT = "images/qmic-logo.png"
+"""Logo shown on the light site header.
+
+The main header has a light background, so it needs a dark logo. If you set
+your own ``THEME_LOGO``, set this to a dark version of it too. Set it to
+``None`` to use ``THEME_LOGO`` everywhere.
+"""
 
 THEME_SITENAME = _("InvenioRDM")
 """Site name."""

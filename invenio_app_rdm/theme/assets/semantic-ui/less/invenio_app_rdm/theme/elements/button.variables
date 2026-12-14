@@ -2,5 +2,10 @@
          Invenio App RDM Button Variables
 ***********************************************/
 
-@searchButtonColor: #fb8273;
+@searchButtonColor: @primaryColor;
+
+/* Soft look: pill-shaped buttons on a quiet neutral */
+@borderRadius: @pillRadius;
+@backgroundColor: #e7e5e4;
+@horizontalPadding: 1.6em;
 @textOnlyHorizontalPadding: 0.5rem;
